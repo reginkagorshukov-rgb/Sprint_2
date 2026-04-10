@@ -29,7 +29,7 @@ class EmployeeSalary:
 
 
 employee1 = EmployeeSalary.get_hours("Василина", rest_days=3)
-print(f"{employee1.name}, {employee1.hours}, {employee1.salary()}")  # 40 * 400 = 16000
+print(f"{employee1.name}, {employee1.hours}, {employee1.salary()}")
 
 
 employee2 = EmployeeSalary.get_email("Klim", hours=20)
@@ -38,4 +38,4 @@ print(f"{employee2.name}, {employee2.email}, {employee2.salary()}")
 
 EmployeeSalary.set_hourly_payment(500)
 employee3 = EmployeeSalary.get_hours("Регина", rest_days=3)
-print(f"{employee3.name}, {employee3.hours}, {employee3.salary()}")  # 48 * 500 = 24000
+print(f"{employee3.name}, {employee3.hours}, {employee3.salary()}")
